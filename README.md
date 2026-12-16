@@ -26,10 +26,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/rahulnanhore05/Leetcode/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/rahulnanhore05/Leetcode/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/rahulnanhore05/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/rahulnanhore05/Leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rahulnanhore05/Leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/rahulnanhore05/Leetcode/tree/master/0217-contains-duplicate) |
 ## Binary Search
 |  |
 | ------- |
@@ -89,4 +91,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/rahulnanhore05/Leetcode/tree/master/0509-fibonacci-number) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/rahulnanhore05/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
