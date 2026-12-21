@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/rahulnanhore05/Leetcode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/rahulnanhore05/Leetcode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/rahulnanhore05/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rahulnanhore05/Leetcode/tree/master/0344-reverse-string) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rahulnanhore05/Leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/rahulnanhore05/Leetcode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/rahulnanhore05/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/rahulnanhore05/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rahulnanhore05/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/rahulnanhore05/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/rahulnanhore05/Leetcode/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/rahulnanhore05/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rahulnanhore05/Leetcode/tree/master/0268-missing-number) |
