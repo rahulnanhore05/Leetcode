@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/rahulnanhore05/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/rahulnanhore05/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rahulnanhore05/Leetcode/tree/master/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/rahulnanhore05/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/rahulnanhore05/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## String
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/rahulnanhore05/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/rahulnanhore05/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/rahulnanhore05/Leetcode/tree/master/0344-reverse-string) |
+| [0844-backspace-string-compare](https://github.com/rahulnanhore05/Leetcode/tree/master/0844-backspace-string-compare) |
 ## Array
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rahulnanhore05/Leetcode/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/rahulnanhore05/Leetcode/tree/master/0844-backspace-string-compare) |
 | [2487-remove-nodes-from-linked-list](https://github.com/rahulnanhore05/Leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Sliding Window
 |  |
@@ -114,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/rahulnanhore05/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/rahulnanhore05/Leetcode/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/rahulnanhore05/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/rahulnanhore05/Leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
